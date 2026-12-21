@@ -305,5 +305,27 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;a
   });
 })();
 </script>
-</body>
+<script>
+(function(){
+  var A4W_LABEL='AW-824846059/FgWEcoAsrdEdE0vNqIkD';
+  function a4wConv(cb){
+    try{
+      if(typeof gtag==='function'){
+        gtag('event','conversion',{'send_to':A4W_LABEL,'event_callback':function(){ if(cb)cb(); }});
+      } else { if(cb)cb(); }
+    }catch(e){ if(cb)cb(); }
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target && e.target.closest ? e.target.closest('a[href*="wa.me"]') : null;
+    if(!a) return;
+    var href=a.getAttribute('href'); var done=false;
+    function go(){ if(done)return; done=true; window.location.href=href; }
+    e.preventDefault();
+    a4wConv(go);
+    setTimeout(go,800);
+  },false);
+  var f=document.getElementById('leadForm');
+  if(f){ f.addEventListener('submit',function(){ a4wConv(); }); }
+})();
+</script></body>
 </html>
