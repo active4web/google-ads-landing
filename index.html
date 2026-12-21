@@ -29,8 +29,8 @@ a{color:var(--brand);text-decoration:none}
 .wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
 header.site{background:var(--navy);color:#fff}
 header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;color:#fff}
-.logo .mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,#2f80ed,#56ccf2);display:grid;place-items:center;font-size:15px;font-weight:800;color:#04101f}
+.logo{display:flex;align-items:center;text-decoration:none}
+.logo img{display:block;height:56px;width:auto}
 header.site a.phone{color:#cfe0ff;font-size:15px;font-weight:600}
 .hero{background:radial-gradient(1200px 420px at 80% -10%,#1d4e8f 0%,var(--navy) 60%);color:#fff;padding:44px 0 40px}
 .hero h1{font-size:30px;line-height:1.35;margin:0 0 14px;font-weight:800}
@@ -90,7 +90,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;a
 
 <header class="site">
   <div class="wrap">
-    <span class="logo"><span class="mark">AW</span> Active4Web</span>
+    <a class="logo" href="/" aria-label="Active4Web"><img src="logo-a4w.png" alt="Active4Web" width="557" height="485"></a>
     <a class="phone" href="tel:+201062371124" dir="ltr">0106 237 1124</a>
   </div>
 </header>
