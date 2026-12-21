@@ -23,5 +23,5 @@ Serve the folder as a static site. The entry point is `index.html` at the root, 
 
 ## Notes
 
-- Phone number used across the page: 01062371124.
+- Phone number used across the page: 01223026467.
 - Prices and portfolio items are real; the page makes no ranking or delivery-time promises.
